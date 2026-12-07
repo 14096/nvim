@@ -1,0 +1,32 @@
+return {
+  "mason-org/mason-lspconfig.nvim",
+  event = "BufEnter",
+  dependencies = {
+    "mason-org/mason.nvim",
+    "neovim/nvim-lspconfig",
+  },
+  opts = {
+    ensure_installed = {
+      "bashls",
+      "clangd",
+      "csharp_ls",
+      "cssls",
+      "dockerls",
+      "dotls",
+      "gopls",
+      "html",
+      "jsonls",
+      "lemminx",
+      "lua_ls",
+      "powershell_es",
+      "pylsp",
+      "rust_analyzer",
+      "tsc",
+      "vimls",
+      "yamlls",
+      "zls",
+    },
+    automatic_enable = true,
+    automatic_installation = true,
+  },
+}
